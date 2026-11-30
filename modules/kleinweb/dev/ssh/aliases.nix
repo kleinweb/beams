@@ -20,6 +20,9 @@ let
 in
 {
   programs.ssh.settings = {
+    "ijtelepresence-production" = mkKinstaHost "ijtelepresence" 33192;
+    "ijtelepresence-staging" = mkKinstaHost "ijtelepresence" 37693;
+
     "isprsite-production" = mkKinstaHost "isprsite" 25527;
     "isprsite-staging" = mkKinstaHost3 "isprsite" 54877;
 
@@ -38,8 +41,7 @@ in
     "phillyn-production" = mkKinstaHost "phillyn" 26531;
     "phillyn-staging" = mkKinstaHost "phillyn" 12126;
 
-    "ijtelepresence-production" = mkKinstaHost "ijtelepresence" 33192;
-    "ijtelepresence-staging" = mkKinstaHost "ijtelepresence" 37693;
+    "seesaw-production" = mkKinstaHost4 "seesaw" 41157;
 
     "telepresence-production" = mkKinstaHost "telepresence" 50992;
     "telepresence-staging" = mkKinstaHost "telepresence" 40360;
@@ -52,7 +54,5 @@ in
 
     "whipradio-production" = mkKinstaHost "whipradio" 65493;
     "whipradio-staging" = mkKinstaHost2 "whipradio" 46336;
-
-    "seesaw-production" = mkKinstaHost4 "seesaw" 41157;
   };
 }
