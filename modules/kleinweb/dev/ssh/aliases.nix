@@ -49,7 +49,7 @@ in
     "templenews-production" = mkKinstaHost "templenews" 41991;
     "templenews-staging" = mkKinstaHost3 "templenews" 59430;
 
-    "templetv-production" = mkKinstaHost2 "templetv" 63318;
+    "templetv-production" = mkKinstaHost "templetv" 32486;
     "templetv-staging" = mkKinstaHost2 "templetv" 63318;
 
     "whipradio-production" = mkKinstaHost "whipradio" 65493;
